@@ -2,7 +2,7 @@
 
 Sitio web del **Instituto Horizonte** hecho con React y Vite. Tiene dos partes: un **sitio público** con la información de la institución y un formulario de contacto, y un **panel administrativo** para gestionar alumnos, docentes, cursos y mensajes después de iniciar sesión.
 
-Consume la API de [institucion_back_end](https://github.com/dannygetcode/institucion_back_end).
+Consume la API del [backend](../backend/) de este mismo repositorio.
 
 ![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)
@@ -67,7 +67,7 @@ La URL del backend está escrita directamente en cada archivo como `http://172.2
 
 ## Cómo ejecutarlo
 
-Requisitos: Node.js 18 o superior y el [backend](https://github.com/dannygetcode/institucion_back_end) corriendo.
+Requisitos: Node.js 18 o superior y el [backend](../backend/) corriendo.
 
 ```bash
 npm install
@@ -76,7 +76,7 @@ npm run dev
 
 Abre `http://localhost:5173`. El backend ya acepta CORS desde ese origen.
 
-Para entrar al panel necesitas un usuario creado en el backend con `POST /api/auth/register` (ver su README).
+Para entrar al panel necesitas un usuario creado en el backend con `POST /api/auth/register` (ver el [ejemplo en backend/README.md](../backend/README.md#ejemplo-con-curl)).
 
 | Comando | Qué hace |
 |---|---|

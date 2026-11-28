@@ -2,7 +2,7 @@
 
 API REST del sitio web del **Instituto Horizonte**. Gestiona alumnos, docentes y cursos, recibe los mensajes del formulario de contacto y protege el panel administrativo con inicio de sesión por JWT y roles.
 
-Es el backend de [institucion_front_end](https://github.com/dannygetcode/institucion_front_end).
+Es el backend del [frontend](../frontend/) de este mismo repositorio.
 
 ![Java](https://img.shields.io/badge/Java-17-007396?logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.4.5-6DB33F?logo=springboot&logoColor=white)
