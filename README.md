@@ -1,5 +1,7 @@
 # Instituto Horizonte, sitio web y gestión académica
 
+Link: https://youtu.be/BZ62zpxtQEM
+
 Aplicación web completa para una institución educativa. Tiene un **sitio público**, con la información de la institución, la oferta académica y un formulario de contacto, y un **panel administrativo** donde el personal gestiona alumnos, docentes, cursos y los mensajes recibidos. El panel está protegido con inicio de sesión por JWT y roles.
 
 ![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)
